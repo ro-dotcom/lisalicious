@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Lisalicious Bakes</title>
+  <meta name="description"
+    content="Oops! The page you are looking for does not exist. Indulge in some gravity-defying cookies and cupcakes while you find your way back.">
+
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <style>
+    /* 404 Specific Styling */
+    .error-section {
+      position: relative;
+      width: 100%;
+      min-height: calc(100vh - 80px - 340px); /* Adjust based on header & footer height */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: var(--bg-color);
+      padding: 6rem 2rem;
+    }
+
+    .physics-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: auto; /* Allow clicks on the canvas background */
+    }
+
+    .error-content-card {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      pointer-events: none; /* Make card transparent to mouse events except interactive buttons */
+      max-width: 600px;
+      padding: 3.5rem 2.5rem;
+      border-radius: 28px;
+      background-color: rgba(40, 1, 18, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(242, 166, 200, 0.15);
+      box-shadow: var(--shadow-premium);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      transition: var(--transition-smooth);
+    }
+
+    .error-content-card a,
+    .error-content-card button {
+      pointer-events: auto; /* Enable clicks for CTA button */
+    }
+
+    .error-title {
+      font-family: var(--font-heading);
+      font-size: clamp(3rem, 7vw, 4.5rem);
+      font-weight: 900;
+      color: var(--primary-pink);
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      margin: 0;
+    }
+
+    .error-subtitle {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent-yellow);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: -0.5rem;
+    }
+
+    .error-desc {
+      font-size: 0.95rem;
+      color: var(--text-cream);
+      max-width: 440px;
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+
+    .error-btn {
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      height: 48px;
+      padding: 0 2rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-glow"></div>
+    <div class="preloader-circle"></div>
+    <div class="preloader-logo-wrapper">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-bg">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-fill">
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" id="logo-link">
+        <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <nav class="nav" id="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">HOME</a></li>
+          <li class="nav-item"><a href="index.html#about-us" class="nav-link">ABOUT US</a></li>
+          <li class="nav-item"><a href="menu.html" class="nav-link">MENU</a></li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">PAGES <span class="arrow-down"></span></a>
+            <ul class="dropdown-menu">
+              <li><a href="menu.html">Our Menu</a></li>
+              <li><a href="menu.html?category=cakes">Special Cakes</a></li>
+              <li><a href="index.html#adventure-parallax">Gallery</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">BLOG</a></li>
+          <li class="nav-item"><a href="order-list.html" class="nav-link">MY LIST <span id="list-count"
+                style="margin-left: 5px; background-color: var(--primary-pink); color: var(--text-dark); padding: 2px 6px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">0</span></a>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <a href="order-list.html" class="cart-btn" aria-label="Order List" id="list-button">
+          <svg viewBox="0 0 24 24" class="cart-icon">
+            <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z" />
+          </svg>
+          <span class="cart-badge" id="list-count-badge">0</span>
+        </a>
+        <a href="menu.html" class="menu-btn" id="menu-cta-btn">
+          MENU
+          <svg viewBox="0 0 24 24" class="menu-icon" aria-hidden="true">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Interactive 404 Main Section -->
+  <section class="error-section">
+    <!-- Gravity Physics Canvas -->
+    <canvas id="physics-canvas" class="physics-canvas"></canvas>
+
+    <!-- Glassmorphic Info Card -->
+    <div class="error-content-card" id="error-card">
+      <h1 class="error-title">PAGE NOT FOUND</h1>
+      <div class="error-subtitle">Error 404</div>
+      <p class="error-desc">It looks like this page has crumbled away. Play around with our gravity-bouncing cookies,
+        cakes, and croissants, or head back to discover fresh bakes!</p>
+      <a href="index.html" class="btn btn-primary error-btn">
+        RETURN TO HOME
+        <span class="btn-chevrons">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+          </svg>
+          <svg viewBox="0 0 24 24">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+          </svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Left Column: Brand Info & Newsletter -->
+      <div class="footer-brand-col">
+        <a href="index.html" class="logo footer-logo">
+          <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+        </a>
+
+        <p class="footer-desc">From classic favorites to custom designs, each bake is made with love, ensuring
+          freshness, flavor, and a touch of magic in every bite.</p>
+
+        <div class="footer-newsletter">
+          <h4 class="newsletter-title">SUBSCRIBE TO OUR NEWSLETTER</h4>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Enter your email" required
+              aria-label="Email address for newsletter subscription">
+            <button type="submit" class="newsletter-submit-btn" id="newsletter-submit-btn">
+              <span>SUBSCRIBE</span>
+              <svg class="icon-spinner" viewBox="0 0 24 24" style="display: none;">
+                <path fill="currentColor"
+                  d="M12 2A10 10 0 1 0 22 12A10 10 0 0 0 12 2Zm0 18a8 8 0 1 1 8-8A8 8 0 0 1 12 20Z" opacity=".25" />
+                <path fill="currentColor" d="M12 4V2A10 10 0 0 0 2 12h2a8 8 0 0 1 8-8Z" />
+              </svg>
+              <svg class="icon-checkmark" viewBox="0 0 24 24" style="display: none;">
+                <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                  d="M5 13l4 4L19 7" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Links Grid Column -->
+      <div class="footer-links-grid">
+        <!-- Col 1: Main Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">MAIN PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#about-us">ABOUT US</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Our Bakes -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">OUR BAKES</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html?category=breads">SOURDOUGH BREAD</a></li>
+            <li><a href="menu.html?category=cakes">CELEBRATION CAKES</a></li>
+            <li><a href="menu.html?category=pastries">FRENCH PASTRIES</a></li>
+            <li><a href="menu.html?category=pastries">RASPBERRY TARTS</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Utility Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">UTILITY PAGE</h4>
+          <ul class="footer-links">
+            <li><a href="#">STYLE GUIDE</a></li>
+            <li><a href="#">LICENSES</a></li>
+            <li><a href="#">CHANGELOG</a></li>
+            <li><a href="404.html">404 PAGE</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Follow Us Social handles -->
+      <div class="footer-social-col">
+        <h4 class="footer-col-title">FOLLOW US</h4>
+        <div class="footer-social-icons">
+          <!-- Facebook -->
+          <a href="#" class="social-icon-btn facebook" aria-label="Follow Lisalicious on Facebook">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z" />
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="social-icon-btn instagram" aria-label="Follow Lisalicious on Instagram">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+          </a>
+          <!-- X (Twitter) -->
+          <a href="#" class="social-icon-btn x" aria-label="Follow Lisalicious on X">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-icon-btn youtube" aria-label="Follow Lisalicious on YouTube">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.528 3.545 12 3.545 12 3.545s-7.528 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.022 0 12 0 12s0 3.978.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.86.508 9.388.508 9.388.508s7.528 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.978 24 12 24 12s0-3.978-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Copyright Bar -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p class="copyright-text">© Copyright 2026, All Rights Reserved by Lisalicious</p>
+        <div class="footer-legal-links">
+          <a href="#">PRIVACY POLICY</a>
+          <a href="#">TERMS & CONDITIONS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gravity Physics Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const canvas = document.getElementById('physics-canvas');
+      const ctx = canvas.getContext('2d');
+      const card = document.getElementById('error-card');
+
+      const emojiList = ['🧁', '🍪', '🥐', '🍞', '🍰', '🥨', '🍩', '🥧'];
+      let items = [];
+      let obstacle = null;
+
+      // Physics settings
+      const gravity = 0.35;
+      const bounce = 0.55;
+      const friction = 0.99;
+      const groundFriction = 0.8;
+
+      function resizeCanvas() {
+        canvas.width = canvas.parentElement.clientWidth;
+        canvas.height = canvas.parentElement.clientHeight;
+        updateObstacle();
+      }
+
+      function updateObstacle() {
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        const canvasRect = canvas.getBoundingClientRect();
+        obstacle = {
+          x: rect.left - canvasRect.left,
+          y: rect.top - canvasRect.top,
+          width: rect.width,
+          height: rect.height
+        };
+      }
+
+      function spawnInitialItems() {
+        const count = Math.min(25, Math.floor(canvas.width / 40)); // scale starting items to screen width
+        for (let i = 0; i < count; i++) {
+          items.push({
+            x: Math.random() * canvas.width,
+            y: -100 - Math.random() * 800,
+            vx: Math.random() * 4 - 2,
+            vy: Math.random() * 2,
+            char: emojiList[Math.floor(Math.random() * emojiList.length)],
+            angle: Math.random() * Math.PI * 2,
+            angularVelocity: Math.random() * 0.1 - 0.05,
+            radius: Math.random() * 6 + 18, // 18px to 24px radius
+          });
+        }
+      }
+
+      function spawnItemAt(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        const x = clientX - rect.left;
+        const y = clientY - rect.top;
+
+        items.push({
+          x: x,
+          y: y,
+          vx: Math.random() * 6 - 3,
+          vy: Math.random() * -4 - 3, // shoot upward slightly on click
+          char: emojiList[Math.floor(Math.random() * emojiList.length)],
+          angle: Math.random() * Math.PI * 2,
+          angularVelocity: Math.random() * 0.2 - 0.1,
+          radius: Math.random() * 6 + 18,
+        });
+
+        // Limit total count to keep performance smooth
+        if (items.length > 70) {
+          items.shift();
+        }
+      }
+
+      // Event Listeners
+      window.addEventListener('resize', resizeCanvas);
+      
+      canvas.addEventListener('mousedown', (e) => {
+        spawnItemAt(e.clientX, e.clientY);
+      });
+
+      canvas.addEventListener('touchstart', (e) => {
+        // Prevent default scrolling on canvas touch
+        e.preventDefault();
+        const touch = e.touches[0];
+        spawnItemAt(touch.clientX, touch.clientY);
+      }, { passive: false });
+
+      // Physics Loop
+      function updatePhysics() {
+        items.forEach(item => {
+          // Apply gravity
+          item.vy += gravity;
+          item.vx *= friction;
+          
+          item.x += item.vx;
+          item.y += item.vy;
+          item.angle += item.angularVelocity;
+
+          // Wall Collisions
+          if (item.x - item.radius < 0) {
+            item.x = item.radius;
+            item.vx = -item.vx * bounce;
+            item.angularVelocity *= 0.8;
+          } else if (item.x + item.radius > canvas.width) {
+            item.x = canvas.width - item.radius;
+            item.vx = -item.vx * bounce;
+            item.angularVelocity *= 0.8;
+          }
+
+          // Floor Boundary Collision
+          if (item.y + item.radius > canvas.height) {
+            item.y = canvas.height - item.radius;
+            item.vy = -item.vy * bounce;
+            item.vx *= groundFriction;
+            item.angularVelocity *= groundFriction;
+          }
+
+          // Collision with Central Bounding Card
+          if (obstacle) {
+            const closestX = Math.max(obstacle.x, Math.min(item.x, obstacle.x + obstacle.width));
+            const closestY = Math.max(obstacle.y, Math.min(item.y, obstacle.y + obstacle.height));
+            const dx = item.x - closestX;
+            const dy = item.y - closestY;
+            const distSq = dx * dx + dy * dy;
+
+            if (distSq < item.radius * item.radius) {
+              const dist = Math.sqrt(distSq);
+              let nx = 0;
+              let ny = 0;
+
+              if (dist > 0.01) {
+                nx = dx / dist;
+                ny = dy / dist;
+                item.x = closestX + nx * item.radius;
+                item.y = closestY + ny * item.radius;
+              } else {
+                // Completely inside the card - resolve by pushing to closest boundary
+                const dl = item.x - obstacle.x;
+                const dr = (obstacle.x + obstacle.width) - item.x;
+                const dt = item.y - obstacle.y;
+                const db = (obstacle.y + obstacle.height) - item.y;
+                const min = Math.min(dl, dr, dt, db);
+
+                if (min === dl) { nx = -1; item.x = obstacle.x - item.radius; }
+                else if (min === dr) { nx = 1; item.x = obstacle.x + obstacle.width + item.radius; }
+                else if (min === dt) { ny = -1; item.y = obstacle.y - item.radius; }
+                else { ny = 1; item.y = obstacle.y + obstacle.height + item.radius; }
+              }
+
+              const normalVel = item.vx * nx + item.vy * ny;
+              if (normalVel < 0) {
+                const impulse = -(1 + bounce) * normalVel;
+                item.vx += impulse * nx;
+                item.vy += impulse * ny;
+                item.angularVelocity += (item.vx * ny - item.vy * nx) * 0.02;
+              }
+            }
+          }
+        });
+
+        // Resolve Item-to-Item Collisions (Single-pass for maximum performance)
+        for (let i = 0; i < items.length; i++) {
+          const a = items[i];
+          for (let j = i + 1; j < items.length; j++) {
+            const b = items[j];
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const distSq = dx * dx + dy * dy;
+            const minDist = a.radius + b.radius;
+
+            if (distSq < minDist * minDist) {
+              const dist = Math.sqrt(distSq) || 0.1;
+              const overlap = minDist - dist;
+              
+              // Normal direction
+              const nx = dx / dist;
+              const ny = dy / dist;
+
+              // Move items away to prevent stacking overlap
+              a.x -= nx * overlap * 0.5;
+              a.y -= ny * overlap * 0.5;
+              b.x += nx * overlap * 0.5;
+              b.y += ny * overlap * 0.5;
+
+              // Relative Velocity
+              const rvx = b.vx - a.vx;
+              const rvy = b.vy - a.vy;
+              const normalVel = rvx * nx + rvy * ny;
+
+              if (normalVel < 0) {
+                // Bounce collision impulse
+                const impulse = -(1 + bounce) * normalVel * 0.5;
+                a.vx -= impulse * nx;
+                a.vy -= impulse * ny;
+                b.vx += impulse * nx;
+                b.vy += impulse * ny;
+              }
+            }
+          }
+        }
+      }
+
+      function drawScene() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        items.forEach(item => {
+          ctx.save();
+          ctx.translate(item.x, item.y);
+          ctx.rotate(item.angle);
+          
+          // Draw Emoji centered
+          ctx.font = `${item.radius * 2}px Outfit, sans-serif`;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(item.char, 0, 0);
+          ctx.restore();
+        });
+      }
+
+      function tick() {
+        updatePhysics();
+        drawScene();
+        requestAnimationFrame(tick);
+      }
+
+      // Initialize
+      resizeCanvas();
+      spawnInitialItems();
+      
+      // Delay starting physics loop slightly to let fonts/layout stabilize
+      setTimeout(() => {
+        updateObstacle(); // Initialize obstacle coordinates once layout is fully settled
+        tick();
+      }, 200);
+    });
+  </script>
+
+  <!-- Interactive Core JS -->
+  <script src="index.js?v=2"></script>
+</body>
+
+</html>

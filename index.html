@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lisalicious | Premium Home-Baking & Desserts</title>
+  <meta name="description"
+    content="Indulge in Lisalicious - premium cakes, cupcakes, cookies, and sweet treats crafted with love. Experience the feel of sweet.">
+
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-glow"></div>
+    <div class="preloader-circle"></div>
+    <div class="preloader-logo-wrapper">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-bg">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-fill">
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" id="logo-link">
+        <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <nav class="nav" id="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item active"><a href="index.html" class="nav-link">HOME</a></li>
+          <li class="nav-item"><a href="index.html#about-us" class="nav-link">ABOUT US</a></li>
+          <li class="nav-item"><a href="menu.html" class="nav-link">MENU</a></li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">PAGES <span class="arrow-down"></span></a>
+            <ul class="dropdown-menu">
+              <li><a href="menu.html">Our Menu</a></li>
+              <li><a href="menu.html?category=cakes">Special Cakes</a></li>
+              <li><a href="index.html#adventure-parallax">Gallery</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">BLOG</a></li>
+          <li class="nav-item"><a href="order-list.html" class="nav-link">MY LIST <span id="list-count"
+                style="margin-left: 5px; background-color: var(--primary-pink); color: var(--text-dark); padding: 2px 6px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">0</span></a>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <a href="order-list.html" class="cart-btn" aria-label="Order List" id="list-button">
+          <svg viewBox="0 0 24 24" class="cart-icon">
+            <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z" />
+          </svg>
+          <span class="cart-badge" id="list-count-badge">0</span>
+        </a>
+        <a href="menu.html" class="menu-btn" id="menu-cta-btn">
+          MENU
+          <svg viewBox="0 0 24 24" class="menu-icon" aria-hidden="true">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slider / Hero Section -->
+  <main class="hero-slider">
+    <!-- Left Navigation Arrow (outside content container or aligned to left screen edge) -->
+    <button class="slider-arrow arrow-left" id="prev-btn" aria-label="Previous Slide">
+      <svg viewBox="0 0 24 24">
+        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+        <path d="M10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
+      </svg>
+    </button>
+
+    <!-- Slider Container -->
+    <div class="slider-container">
+
+      <!-- Slide 1 (Active) -->
+      <div class="slide active" data-index="1">
+        <div class="slide-content">
+          <!-- Tagline -->
+          <div class="tagline">
+            <span class="tag-toggle">
+              <span class="toggle-circle pink"></span>
+              <span class="toggle-circle white"></span>
+            </span>
+            BAKED FRESH ALWAYS
+          </div>
+
+          <!-- Main Heading -->
+          <div class="heading-wrapper">
+            <h1 class="main-heading">
+              YOUR FEEL<br>OF SWEET
+            </h1>
+            <!-- Starburst Badge -->
+            <div class="starburst-badge">
+              <svg viewBox="0 0 100 100" class="starburst-shape">
+                <path
+                  d="M 100.0,50.0 L 91.6,55.5 L 98.3,62.9 L 88.8,66.1 L 93.3,75.0 L 83.3,75.6 L 85.4,85.4 L 75.6,83.3 L 75.0,93.3 L 66.1,88.8 L 62.9,98.3 L 55.5,91.6 L 50.0,100.0 L 44.5,91.6 L 37.1,98.3 L 33.9,88.8 L 25.0,93.3 L 24.4,83.3 L 14.6,85.4 L 16.7,75.6 L 6.7,75.0 L 11.2,66.1 L 1.7,62.9 L 8.4,55.5 L 0.0,50.0 L 8.4,44.5 L 1.7,37.1 L 11.2,33.9 L 6.7,25.0 L 16.7,24.4 L 14.6,14.6 L 24.4,16.7 L 25.0,6.7 L 33.9,11.2 L 37.1,1.7 L 44.5,8.4 L 50.0,0.0 L 55.5,8.4 L 62.9,1.7 L 66.1,11.2 L 75.0,6.7 L 75.6,16.7 L 85.4,14.6 L 83.3,24.4 L 93.3,25.0 L 88.8,33.9 L 98.3,37.1 L 91.6,44.5 Z" />
+              </svg>
+              <div class="badge-text">
+                <span>BAKING WITH</span>
+                <strong>HEART</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="description">
+            We honor our heritage by using classic methods and the finest, purest ingredients. Taste the difference that
+            our signature chocolate fudge cake decorated with love brings to your table.
+          </p>
+
+          <!-- Buttons -->
+          <div class="cta-buttons">
+            <a href="menu.html" class="btn btn-primary">
+              ORDER NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+            <a href="contact.html?type=order" class="btn btn-secondary">
+              BOOK NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="slide-image-wrapper">
+          <img src="assets/hero-dessert.png"
+            alt="Lisalicious professionally styled round chocolate fudge cake decorated with chocolate hearts and silver spheres"
+            class="slide-image">
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" data-index="2">
+        <div class="slide-content">
+          <!-- Tagline -->
+          <div class="tagline">
+            <span class="tag-toggle">
+              <span class="toggle-circle pink"></span>
+              <span class="toggle-circle white"></span>
+            </span>
+            100% ORGANIC & PURE
+          </div>
+
+          <!-- Main Heading -->
+          <div class="heading-wrapper">
+            <h2 class="main-heading">
+              SWEET BITES<br>OF HEAVEN
+            </h2>
+            <!-- Starburst Badge -->
+            <div class="starburst-badge">
+              <svg viewBox="0 0 100 100" class="starburst-shape">
+                <path
+                  d="M 100.0,50.0 L 91.6,55.5 L 98.3,62.9 L 88.8,66.1 L 93.3,75.0 L 83.3,75.6 L 85.4,85.4 L 75.6,83.3 L 75.0,93.3 L 66.1,88.8 L 62.9,98.3 L 55.5,91.6 L 50.0,100.0 L 44.5,91.6 L 37.1,98.3 L 33.9,88.8 L 25.0,93.3 L 24.4,83.3 L 14.6,85.4 L 16.7,75.6 L 6.7,75.0 L 11.2,66.1 L 1.7,62.9 L 8.4,55.5 L 0.0,50.0 L 8.4,44.5 L 1.7,37.1 L 11.2,33.9 L 6.7,25.0 L 16.7,24.4 L 14.6,14.6 L 24.4,16.7 L 25.0,6.7 L 33.9,11.2 L 37.1,1.7 L 44.5,8.4 L 50.0,0.0 L 55.5,8.4 L 62.9,1.7 L 66.1,11.2 L 75.0,6.7 L 75.6,16.7 L 85.4,14.6 L 83.3,24.4 L 93.3,25.0 L 88.8,33.9 L 98.3,37.1 L 91.6,44.5 Z" />
+              </svg>
+              <div class="badge-text">
+                <span>HAND CRAFTED</span>
+                <strong>LOVE</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="description">
+            Discover our beautiful swirled marble cake with vibrant pink, vanilla, and chocolate swirls. Handcrafted
+            with care to bring joy to your sweet cravings.
+          </p>
+
+          <!-- Buttons -->
+          <div class="cta-buttons">
+            <a href="menu.html" class="btn btn-primary">
+              ORDER NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+            <a href="contact.html?type=order" class="btn btn-secondary">
+              BOOK NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="slide-image-wrapper">
+          <img src="assets/hero-dessert-2.png"
+            alt="Lisalicious freshly sliced Swirled Marble Cake displaying pink, vanilla, and chocolate swirls"
+            class="slide-image">
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" data-index="3">
+        <div class="slide-content">
+          <!-- Tagline -->
+          <div class="tagline">
+            <span class="tag-toggle">
+              <span class="toggle-circle pink"></span>
+              <span class="toggle-circle white"></span>
+            </span>
+            MADE DAILY WITH CARE
+          </div>
+
+          <!-- Main Heading -->
+          <div class="heading-wrapper">
+            <h2 class="main-heading">
+              MEMORIES OF<br>SWEETNESS
+            </h2>
+            <!-- Starburst Badge -->
+            <div class="starburst-badge">
+              <svg viewBox="0 0 100 100" class="starburst-shape">
+                <path
+                  d="M 100.0,50.0 L 91.6,55.5 L 98.3,62.9 L 88.8,66.1 L 93.3,75.0 L 83.3,75.6 L 85.4,85.4 L 75.6,83.3 L 75.0,93.3 L 66.1,88.8 L 62.9,98.3 L 55.5,91.6 L 50.0,100.0 L 44.5,91.6 L 37.1,98.3 L 33.9,88.8 L 25.0,93.3 L 24.4,83.3 L 14.6,85.4 L 16.7,75.6 L 6.7,75.0 L 11.2,66.1 L 1.7,62.9 L 8.4,55.5 L 0.0,50.0 L 8.4,44.5 L 1.7,37.1 L 11.2,33.9 L 6.7,25.0 L 16.7,24.4 L 14.6,14.6 L 24.4,16.7 L 25.0,6.7 L 33.9,11.2 L 37.1,1.7 L 44.5,8.4 L 50.0,0.0 L 55.5,8.4 L 62.9,1.7 L 66.1,11.2 L 75.0,6.7 L 75.6,16.7 L 85.4,14.6 L 83.3,24.4 L 93.3,25.0 L 88.8,33.9 L 98.3,37.1 L 91.6,44.5 Z" />
+              </svg>
+              <div class="badge-text">
+                <span>100% PURE</span>
+                <strong>DELIGHT</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="description">
+            Bring warmth to your gatherings with our custom message brownies, handcrafted tarts, and artisanal cookies.
+            Perfectly balanced flavours for the ultimate sweet indulgence.
+          </p>
+
+          <!-- Buttons -->
+          <div class="cta-buttons">
+            <a href="menu.html" class="btn btn-primary">
+              ORDER NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+            <a href="contact.html?type=order" class="btn btn-secondary">
+              BOOK NOW
+              <span class="btn-chevrons">
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="slide-image-wrapper">
+          <img src="assets/hero-dessert-3.png"
+            alt="Lisalicious box of Custom Message Brownies decorated with hand-piped pink and white icing"
+            class="slide-image">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Navigation Arrow (outside content container or aligned to right screen edge) -->
+    <button class="slider-arrow arrow-right" id="next-btn" aria-label="Next Slide">
+      <svg viewBox="0 0 24 24">
+        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+      </svg>
+    </button>
+  </main>
+
+  <!-- About Us Section -->
+  <section class="about-section" id="about-us">
+    <div class="about-container">
+      <!-- Left Column: Image -->
+      <div class="about-image-wrapper">
+        <img src="assets/bakers.png"
+          alt="Lisalicious friendly husband and wife baker team smiling in their warm-lit bakery kitchen"
+          class="about-image">
+      </div>
+
+      <!-- Right Column: Content -->
+      <div class="about-content">
+        <!-- Tagline -->
+        <div class="tagline dark-tagline">
+          <span class="tag-toggle">
+            <span class="toggle-circle pink"></span>
+            <span class="toggle-circle white"></span>
+          </span>
+          FROM OUR HOME TO YOURS
+        </div>
+
+        <!-- Heading Wrapper with Rotating Badge -->
+        <div class="heading-wrapper">
+          <h2 class="section-heading">A FAMILY DREAM<br>BAKED TO LIFE</h2>
+          <!-- Dark Rotating Starburst Badge -->
+          <div class="starburst-badge dark-badge">
+            <svg viewBox="0 0 100 100" class="starburst-shape">
+              <path
+                d="M 100.0,50.0 L 91.6,55.5 L 98.3,62.9 L 88.8,66.1 L 93.3,75.0 L 83.3,75.6 L 85.4,85.4 L 75.6,83.3 L 75.0,93.3 L 66.1,88.8 L 62.9,98.3 L 55.5,91.6 L 50.0,100.0 L 44.5,91.6 L 37.1,98.3 L 33.9,88.8 L 25.0,93.3 L 24.4,83.3 L 14.6,85.4 L 16.7,75.6 L 6.7,75.0 L 11.2,66.1 L 1.7,62.9 L 8.4,55.5 L 0.0,50.0 L 8.4,44.5 L 1.7,37.1 L 11.2,33.9 L 6.7,25.0 L 16.7,24.4 L 14.6,14.6 L 24.4,16.7 L 25.0,6.7 L 33.9,11.2 L 37.1,1.7 L 44.5,8.4 L 50.0,0.0 L 55.5,8.4 L 62.9,1.7 L 66.1,11.2 L 75.0,6.7 L 75.6,16.7 L 85.4,14.6 L 83.3,24.4 L 93.3,25.0 L 88.8,33.9 L 98.3,37.1 L 91.6,44.5 Z" />
+            </svg>
+            <div class="badge-text">
+              <span>ESTABLISHED</span>
+              <strong>2020</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <p class="about-description">
+          We are a husband-and-wife team passionate about creating fresh cookies, delightful bakery treats, and custom
+          cakes that bring joy to every occasion. What started as a small family dream has now become a place where
+          warmth, love, and fresh bakes come together. Along with our cozy shop, we offer convenient home delivery and
+          table booking so you can enjoy our treats your way. Every item is crafted with care, baked fresh daily, and
+          made to share the sweetness of life with you and your loved ones.
+        </p>
+
+        <!-- Button -->
+        <a href="#" class="btn btn-dark" id="about-cta-btn">
+          MORE ABOUT US
+          <span class="btn-chevrons">
+            <svg viewBox="0 0 24 24">
+              <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+            </svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Philosophy Marquee Section -->
+  <section class="marquee-section" aria-label="Brand Philosophy">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>HAPPINESS.</span>
+        <span>FRESH.</span>
+        <span>WARM.</span>
+        <span>DELICIOUS.</span>
+        <span>HOMEMADE.</span>
+        <span>CRAFTED WITH LOVE.</span>
+        <span>BAKED DAILY.</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>HAPPINESS.</span>
+        <span>FRESH.</span>
+        <span>WARM.</span>
+        <span>DELICIOUS.</span>
+        <span>HOMEMADE.</span>
+        <span>CRAFTED WITH LOVE.</span>
+        <span>BAKED DAILY.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Showcase Section -->
+  <section class="video-showcase-section" aria-label="Process Showcase Video">
+    <div class="video-showcase-container">
+      <div class="video-wrapper">
+        <video id="showcase-video" loop muted playsinline autoplay>
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-baker-kneading-dough-40617-large.mp4"
+            type="video/mp4">
+          <source
+            src="https://player.vimeo.com/external/372555855.sd.mp4?s=0f1e38a34ed9f5a771996d4652b8b4f770c218fe&profile_id=139&oauth2_token_id=1223210874"
+            type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- Video Controls Overlay -->
+        <div class="video-controls">
+          <!-- Mute / Unmute Button -->
+          <button class="video-btn mute-btn" id="video-mute-btn" aria-label="Unmute Video">
+            <svg class="icon-volume-mute" viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M3.63 3.63L2.36 4.9l4.58 4.58H3v5h4l5 5v-4.58l4.58 4.58c-.65.43-1.39.73-2.18.89v2.02c1.32-.27 2.52-.92 3.51-1.85l2.18 2.18 1.27-1.27L3.63 3.63zM9 13H5v-2h2.58L9 12.42V13zm3 4.58L9.42 15H9v-.42l3 3V17.58zM12 4L9 7v1.58l3 3V4zm4.5 8c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.21.05-.42.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 15.91 21 14 21 12c0-4.88-4-8.88-9-9v2.02c3.89.13 7 3.29 7 6.98z" />
+            </svg>
+            <svg class="icon-volume-up" viewBox="0 0 24 24" style="display: none;">
+              <path fill="currentColor"
+                d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+            </svg>
+          </button>
+
+          <!-- Play / Pause Button -->
+          <button class="video-btn play-btn" id="video-play-btn" aria-label="Pause Video">
+            <svg class="icon-pause" viewBox="0 0 24 24">
+              <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+            </svg>
+            <svg class="icon-play" viewBox="0 0 24 24" style="display: none;">
+              <path fill="currentColor" d="M8 5v14l11-7z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="menu-container">
+      <!-- Section Header -->
+      <div class="menu-header">
+        <div class="menu-header-left">
+          <div class="tagline dark-tagline">
+            <span class="tag-toggle">
+              <span class="toggle-circle pink"></span>
+              <span class="toggle-circle white"></span>
+            </span>
+            MENU
+          </div>
+          <h2 class="section-heading">OUR TASTY MENU</h2>
+        </div>
+        <div class="menu-header-right">
+          <a href="menu.html" class="btn-view-all">
+            VIEW ALL
+            <svg class="chevron-double" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.41 6L5 7.41 9.58 12 5 16.59 6.41 18l6-6z" />
+              <path d="M13 6l-1.41 1.41L16.17 12l-4.58 4.59L13 18l6-6z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid">
+        <!-- Card 1: Cakes -->
+        <div class="menu-card">
+          <div class="menu-image-wrapper">
+            <img src="assets/menu-cakes.png" alt="Lisalicious gourmet chocolate raspberry cake" class="menu-image">
+          </div>
+          <a href="menu.html?category=cakes" class="menu-card-btn">CAKES</a>
+        </div>
+
+        <!-- Card 2: Bread -->
+        <div class="menu-card">
+          <div class="menu-image-wrapper">
+            <img src="assets/menu-bread.png" alt="Lisalicious freshly baked sourdough and whole grain bread loaves"
+              class="menu-image">
+          </div>
+          <a href="menu.html?category=breads" class="menu-card-btn">BREAD</a>
+        </div>
+
+        <!-- Card 3: Pastry -->
+        <div class="menu-card">
+          <div class="menu-image-wrapper">
+            <img src="assets/menu-pastry.png" alt="Golden flaky chocolate croissants and danishes" class="menu-image">
+          </div>
+          <a href="menu.html?category=pastries" class="menu-card-btn">PASTRY</a>
+        </div>
+      </div>
+  </section>
+
+  <!-- Join the Adventure Parallax Section -->
+  <section class="adventure-section" id="adventure-parallax">
+    <div class="adventure-sticky">
+      <!-- Faint Faded Starburst Watermark in Background -->
+      <div class="adventure-watermark" id="adventure-watermark">
+        <svg viewBox="0 0 100 100" class="watermark-shape" aria-hidden="true">
+          <path
+            d="M 100.0,50.0 L 91.6,55.5 L 98.3,62.9 L 88.8,66.1 L 93.3,75.0 L 83.3,75.6 L 85.4,85.4 L 75.6,83.3 L 75.0,93.3 L 66.1,88.8 L 62.9,98.3 L 55.5,91.6 L 50.0,100.0 L 44.5,91.6 L 37.1,98.3 L 33.9,88.8 L 25.0,93.3 L 24.4,83.3 L 14.6,85.4 L 16.7,75.6 L 6.7,75.0 L 11.2,66.1 L 1.7,62.9 L 8.4,55.5 L 0.0,50.0 L 8.4,44.5 L 1.7,37.1 L 11.2,33.9 L 6.7,25.0 L 16.7,24.4 L 14.6,14.6 L 24.4,16.7 L 25.0,6.7 L 33.9,11.2 L 37.1,1.7 L 44.5,8.4 L 50.0,0.0 L 55.5,8.4 L 62.9,1.7 L 66.1,11.2 L 75.0,6.7 L 75.6,16.7 L 85.4,14.6 L 83.3,24.4 L 93.3,25.0 L 88.8,33.9 L 98.3,37.1 L 91.6,44.5 Z" />
+        </svg>
+      </div>
+
+      <!-- Floating Parallax Images on Left and Right Sides only (Center is kept clear) -->
+      <div class="adventure-images">
+        <!-- Left Side Images -->
+        <div class="adventure-img-item img-left-1">
+          <div class="img-inner-card">
+            <img src="assets/hero-dessert-3.png" alt="Delicious baked goods assortment">
+          </div>
+        </div>
+        <div class="adventure-img-item img-left-2">
+          <div class="img-inner-card">
+            <img src="assets/hero-dessert.png" alt="Premium gourmet cake display">
+          </div>
+        </div>
+        <div class="adventure-img-item img-left-3">
+          <div class="img-inner-card">
+            <img src="assets/menu-tart.png" alt="Delicious raspberry custard tart">
+          </div>
+        </div>
+        <!-- Right Side Images -->
+        <div class="adventure-img-item img-right-1">
+          <div class="img-inner-card">
+            <img src="assets/hero-dessert-2.png" alt="Beautiful cupcakes frosting">
+          </div>
+        </div>
+        <div class="adventure-img-item img-right-2">
+          <div class="img-inner-card">
+            <img src="assets/menu-cakes.png" alt="Premium chocolate fudge cake">
+          </div>
+        </div>
+        <div class="adventure-img-item img-right-3">
+          <div class="img-inner-card">
+            <img src="assets/menu-pastry.png" alt="Flaky breakfast pastries and croissants">
+          </div>
+        </div>
+      </div>
+
+      <!-- Centered Pinned Heading -->
+      <div class="adventure-heading-container">
+        <h2 class="adventure-heading">
+          <span class="heading-join">JOIN THE</span>
+          <span class="adventure-word-scroller" id="adventure-word-scroller">
+            <span class="word">ADVENTURE</span>
+            <span class="word">SWEETNESS</span>
+            <span class="word">JOURNEY</span>
+            <span class="word">DELIGHT</span>
+            <span class="word">FLAVORS</span>
+          </span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Collection Section -->
+  <section class="signature-section" id="signature-collection">
+    <div class="signature-container">
+
+      <!-- Tagline & Header -->
+      <div class="signature-header">
+        <div class="tagline dark-tagline">
+          <span class="tag-toggle">
+            <span class="toggle-circle pink"></span>
+            <span class="toggle-circle white"></span>
+          </span>
+          THE BAKER'S BEST
+        </div>
+        <h2 class="signature-title">THE SIGNATURE COLLECTION</h2>
+      </div>
+
+      <!-- Carousel Showcase Grid -->
+      <div class="signature-showcase">
+        <!-- Left Column: Specs -->
+        <div class="specs-col specs-left" id="signature-specs-left">
+          <div class="spec-item">
+            <span class="spec-label">Key Ingredient</span>
+            <span class="spec-value" id="spec-ingredient">MADE WITH COCOA</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Product Size</span>
+            <span class="spec-value" id="spec-size">8-INCH CAKE</span>
+          </div>
+        </div>
+
+        <!-- Center Column: Image & Nav -->
+        <div class="carousel-center">
+          <!-- Navigation Arrow Left -->
+          <button class="carousel-nav-btn prev" id="sig-prev-btn" aria-label="Previous Signature Item">
+            <span class="nav-btn-chevrons">
+              <svg viewBox="0 0 24 24">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+              </svg>
+            </span>
+          </button>
+
+          <!-- Main Display Card -->
+          <div class="carousel-card">
+            <div class="card-inner-wrapper">
+              <img src="assets/menu-fudge-cake.png" alt="Classic Chocolate Fudge Cake" id="sig-display-img"
+                class="sig-image">
+            </div>
+          </div>
+
+          <!-- Navigation Arrow Right -->
+          <button class="carousel-nav-btn next" id="sig-next-btn" aria-label="Next Signature Item">
+            <span class="nav-btn-chevrons">
+              <svg viewBox="0 0 24 24">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- Right Column: Specs -->
+        <div class="specs-col specs-right" id="signature-specs-right">
+          <div class="spec-item">
+            <span class="spec-label">Key Color</span>
+            <span class="spec-value" id="spec-color">VELVETY CHOCOLATE</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Flavor Note</span>
+            <span class="spec-value" id="spec-flavor">RASPBERRY SWIRL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Showcase Details -->
+      <div class="signature-footer">
+        <div class="slide-indicator" id="sig-indicator">1/4</div>
+        <h3 class="sig-product-title" id="sig-product-title">CLASSIC CHOCOLATE FUDGE CAKE</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonial-section" id="testimonials">
+    <div class="testimonial-container">
+      <!-- Section Header -->
+      <div class="testimonial-header">
+        <div class="tagline dark-tagline">
+          <span class="tag-toggle">
+            <span class="toggle-circle pink"></span>
+            <span class="toggle-circle white"></span>
+          </span>
+          TESTIMONIAL
+        </div>
+        <h2 class="testimonial-title">LOVED BY OUR CUSTOMERS</h2>
+      </div>
+
+      <!-- Testimonial Cards Carousel -->
+      <div class="testimonial-slider-container">
+        <div class="testimonial-track" id="testimonial-track">
+
+          <!-- Card 1: Ananya Sharma -->
+          <div class="testimonial-card">
+            <div class="quote-icon-wrapper">
+              <svg class="quote-icon" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M22 17C21 21.5 18 26 14 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+                <circle cx="40" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M46 17C45 21.5 42 26 38 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-heading">ABSOLUTELY DELICIOUS!</h3>
+            <p class="card-text">
+              I ordered the Chocolate Fudge Cake for my sister's birthday, and it was beyond perfect! The design was
+              stunning, the flavors were rich, and it was so moist and fresh. You can truly taste the love and effort
+              put into every bite. Highly recommend for any special occasion!
+            </p>
+            <div class="card-author">
+              — Ananya Sharma, <span>Happy Customer</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Kabir Mehta -->
+          <div class="testimonial-card">
+            <div class="quote-icon-wrapper">
+              <svg class="quote-icon" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M22 17C21 21.5 18 26 14 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+                <circle cx="40" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M46 17C45 21.5 42 26 38 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-heading">SIMPLY THE BEST!</h3>
+            <p class="card-text">
+              I've been a loyal customer for years, and this bakery never disappoints. Their artisan sourdough bread has
+              the perfect crust and soft interior. The cinnamon rolls are a weekend tradition in our house. Warm, fresh,
+              and absolutely comforting!
+            </p>
+            <div class="card-author">
+              — Kabir Mehta, <span>Regular Client</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Priya Patel -->
+          <div class="testimonial-card">
+            <div class="quote-icon-wrapper">
+              <svg class="quote-icon" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M22 17C21 21.5 18 26 14 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+                <circle cx="40" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M46 17C45 21.5 42 26 38 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-heading">AMAZING EXPERIENCE!</h3>
+            <p class="card-text">
+              I needed a last-minute cake for a work celebration, and Lisalicious came to the rescue. The online
+              ordering process was so easy, and the cake arrived right on time. Everyone at the office raved about the
+              taste and how elegant it looked. Thank you for making our day so special!
+            </p>
+            <div class="card-author">
+              — Priya Patel, <span>First-Time Buyer</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Rohan Das -->
+          <div class="testimonial-card">
+            <div class="quote-icon-wrapper">
+              <svg class="quote-icon" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M22 17C21 21.5 18 26 14 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+                <circle cx="40" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M46 17C45 21.5 42 26 38 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-heading">HEAVENLY FLAVORS!</h3>
+            <p class="card-text">
+              Their raspberry custard tart is a work of art! The crust is crisp and buttery, and the filling is silky
+              smooth. It has the perfect balance of sweet and tangy. You can tell they use premium, fresh ingredients.
+              I'm completely hooked!
+            </p>
+            <div class="card-author">
+              — Rohan Das, <span>Tart Enthusiast</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Diya Nair -->
+          <div class="testimonial-card">
+            <div class="quote-icon-wrapper">
+              <svg class="quote-icon" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M22 17C21 21.5 18 26 14 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+                <circle cx="40" cy="14" r="7" stroke="var(--primary-pink)" stroke-width="2.5" />
+                <path d="M46 17C45 21.5 42 26 38 28" stroke="var(--primary-pink)" stroke-width="2.5"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-heading">WARM AND FRESH!</h3>
+            <p class="card-text">
+              Every time I walk past the shop, the aroma of fresh baking is irresistible. Their multigrain health bread
+              is a staple for our breakfast. It's hearty, fresh, and keeps us energetic. The staff is always warm,
+              making every visit a delight.
+            </p>
+            <div class="card-author">
+              — Diya Nair, <span>Bread Lover</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+      <!-- Section Header -->
+      <div class="faq-header">
+        <div class="tagline dark-tagline">
+          <span class="tag-toggle">
+            <span class="toggle-circle pink"></span>
+            <span class="toggle-circle white"></span>
+          </span>
+          FAQ
+        </div>
+        <h2 class="faq-title">Frequently Asked Any Question</h2>
+      </div>
+
+      <!-- FAQ Accordion List -->
+      <div class="faq-list">
+
+        <!-- Item 1 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+            <span>How far in advance should I place my order?</span>
+            <span class="faq-icon-circle">
+              <svg viewBox="0 0 24 24" class="faq-chevron">
+                <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+            <div class="faq-answer-content">
+              <p>For our signature cakes and large custom orders, we recommend placing your order at least 2 to 3 days
+                in advance. For weekends and holiday seasons, 5 days is highly recommended to secure your slot.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+            <span>Do you offer custom cake designs?</span>
+            <span class="faq-icon-circle">
+              <svg viewBox="0 0 24 24" class="faq-chevron">
+                <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+            <div class="faq-answer-content">
+              <p>Yes, we love bringing your creative visions to life! You can contact us directly with reference images,
+                size requirements, and color preferences. We'll collaborate with you to craft the perfect custom cake
+                for your special occasion.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+            <span>Do you offer eggless, gluten-free, or vegan cakes?</span>
+            <span class="faq-icon-circle">
+              <svg viewBox="0 0 24 24" class="faq-chevron">
+                <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+            <div class="faq-answer-content">
+              <p>Absolutely! We cater to various dietary preferences. We offer delicious eggless, gluten-free, and vegan
+                options for many of our signature flavors. Please select these preferences when ordering, or mention
+                them to our team.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+            <span>Do you deliver, or is pickup available?</span>
+            <span class="faq-icon-circle">
+              <svg viewBox="0 0 24 24" class="faq-chevron">
+                <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+            <div class="faq-answer-content">
+              <p>We offer both convenient home delivery and quick in-store pickup options. During checkout, you can
+                select your preferred delivery time slot or pick a time to collect your fresh bakes straight from our
+                cozy shop.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+            <span>How should I store my cake after pickup or delivery?</span>
+            <span class="faq-icon-circle">
+              <svg viewBox="0 0 24 24" class="faq-chevron">
+                <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
+            <div class="faq-answer-content">
+              <p>Most of our cakes are best stored in the refrigerator if not consumed immediately. We recommend taking
+                the cake out of the fridge about 20 to 30 minutes before serving to let it return to room temperature
+                for the best texture and flavor.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Satisfy Your Cravings Section -->
+  <section class="cravings-section" id="cravings">
+    <div class="cravings-container">
+
+      <!-- Left side highlights -->
+      <div class="cravings-side left">
+
+        <!-- Highlight 1: Freshly Baked -->
+        <div class="craving-card" data-tilt>
+          <div class="oval-container">
+            <svg class="oval-svg" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="110" cy="45" rx="105" ry="40" class="oval-path" />
+            </svg>
+            <div class="oval-text text-green-gold">
+              <span class="small-tag">100%</span>
+              <span class="main-tag">FRESHLY BAKED</span>
+            </div>
+          </div>
+          <p class="craving-desc">Made with love, baked to perfection—just like homemade!</p>
+        </div>
+
+        <!-- Highlight 2: Natural Ingredients -->
+        <div class="craving-card" data-tilt>
+          <div class="oval-container">
+            <svg class="oval-svg" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="110" cy="45" rx="105" ry="40" class="oval-path" />
+            </svg>
+            <div class="oval-text text-yellow-gold">
+              <span class="main-tag">NATURAL</span>
+              <span class="main-tag">INGREDIENTS</span>
+            </div>
+          </div>
+          <p class="craving-desc">Only real butter, farm-fresh eggs, and the finest flour.</p>
+        </div>
+
+      </div>
+
+      <!-- Center content -->
+      <div class="cravings-center">
+        <div class="tagline light-tagline">
+          <span class="tag-toggle">
+            <span class="toggle-circle pink"></span>
+            <span class="toggle-circle white"></span>
+          </span>
+          SATISFY YOUR CRAVINGS
+        </div>
+        <h2 class="cravings-title">TASTE THE<br>PERFECTION</h2>
+
+        <div class="cravings-ctas">
+          <a href="menu.html" class="btn btn-outline order-btn">
+            ORDER NOW
+            <span class="btn-chevrons">
+              <svg viewBox="0 0 24 24">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right side highlights -->
+      <div class="cravings-side right">
+
+        <!-- Highlight 3: Handcrafted Perfection -->
+        <div class="craving-card" data-tilt>
+          <div class="oval-container">
+            <svg class="oval-svg" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="110" cy="45" rx="105" ry="40" class="oval-path" />
+            </svg>
+            <div class="oval-text text-pink-red">
+              <span class="main-tag">HANDCRAFTED</span>
+              <span class="main-tag">PERFECTION</span>
+            </div>
+          </div>
+          <p class="craving-desc">From delicate frosting to rich fillings, every bite is an art.</p>
+        </div>
+
+        <!-- Highlight 4: No Additives -->
+        <div class="craving-card" data-tilt>
+          <div class="oval-container">
+            <svg class="oval-svg" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="110" cy="45" rx="105" ry="40" class="oval-path" />
+            </svg>
+            <div class="oval-text text-blue-green">
+              <span class="main-tag">NO ARTIFICIAL</span>
+              <span class="main-tag">ADDITIVES</span>
+            </div>
+          </div>
+          <p class="craving-desc">Pure flavors, no shortcuts—just wholesome indulgence!</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Aroma particles rising area -->
+    <div class="aroma-container" id="aroma-container"></div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Left Column: Brand Info & Newsletter -->
+      <div class="footer-brand-col">
+        <a href="index.html" class="logo footer-logo">
+          <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+        </a>
+
+        <p class="footer-desc">From classic favorites to custom designs, each bake is made with love, ensuring
+          freshness, flavor, and a touch of magic in every bite.</p>
+
+        <div class="footer-newsletter">
+          <h4 class="newsletter-title">SUBSCRIBE TO OUR NEWSLETTER</h4>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Enter your email" required
+              aria-label="Email address for newsletter subscription">
+            <button type="submit" class="newsletter-submit-btn" id="newsletter-submit-btn">
+              <span>SUBSCRIBE</span>
+              <svg class="icon-spinner" viewBox="0 0 24 24" style="display: none;">
+                <path fill="currentColor"
+                  d="M12 2A10 10 0 1 0 22 12A10 10 0 0 0 12 2Zm0 18a8 8 0 1 1 8-8A8 8 0 0 1 12 20Z" opacity=".25" />
+                <path fill="currentColor" d="M12 4V2A10 10 0 0 0 2 12h2a8 8 0 0 1 8-8Z" />
+              </svg>
+              <svg class="icon-checkmark" viewBox="0 0 24 24" style="display: none;">
+                <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                  d="M5 13l4 4L19 7" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Links Grid Column -->
+      <div class="footer-links-grid">
+        <!-- Col 1: Main Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">MAIN PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#about-us">ABOUT US</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Our Bakes -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">OUR BAKES</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html?category=breads">SOURDOUGH BREAD</a></li>
+            <li><a href="menu.html?category=cakes">CELEBRATION CAKES</a></li>
+            <li><a href="menu.html?category=pastries">FRENCH PASTRIES</a></li>
+            <li><a href="menu.html?category=pastries">RASPBERRY TARTS</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Utility Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">UTILITY PAGE</h4>
+          <ul class="footer-links">
+            <li><a href="#">STYLE GUIDE</a></li>
+            <li><a href="#">LICENSES</a></li>
+            <li><a href="#">CHANGELOG</a></li>
+            <li><a href="404.html">404 PAGE</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Follow Us Social handles -->
+      <div class="footer-social-col">
+        <h4 class="footer-col-title">FOLLOW US</h4>
+        <div class="footer-social-icons">
+          <!-- Facebook -->
+          <a href="#" class="social-icon-btn facebook" aria-label="Follow Lisalicious on Facebook">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z" />
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="social-icon-btn instagram" aria-label="Follow Lisalicious on Instagram">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+          </a>
+          <!-- X (Twitter) -->
+          <a href="#" class="social-icon-btn x" aria-label="Follow Lisalicious on X">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-icon-btn youtube" aria-label="Follow Lisalicious on YouTube">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.528 3.545 12 3.545 12 3.545s-7.528 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.022 0 12 0 12s0 3.978.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.86.508 9.388.508 9.388.508s7.528 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.978 24 12 24 12s0-3.978-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Copyright Bar -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p class="copyright-text">© Copyright 2026, All Rights Reserved by Lisalicious</p>
+        <div class="footer-legal-links">
+          <a href="#">PRIVACY POLICY</a>
+          <a href="#">TERMS & CONDITIONS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
+    </svg>
+  </button>
+
+  <!-- Interactive JS -->
+  <script src="index.js?v=2"></script>
+</body>
+
+</html>

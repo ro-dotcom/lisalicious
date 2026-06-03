@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Order List | Lisalicious Bakes</title>
+  <meta name="description"
+    content="Review your selected delicacies, adjust quantities, and complete your custom sweet bakes order. Freshly made just for you.">
+
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-glow"></div>
+    <div class="preloader-circle"></div>
+    <div class="preloader-logo-wrapper">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-bg">
+      <img src="nobg_lisalicious.png" alt="Lisalicious" class="preloader-logo-fill">
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" id="logo-link">
+        <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <nav class="nav" id="main-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">HOME</a></li>
+          <li class="nav-item"><a href="index.html#about-us" class="nav-link">ABOUT US</a></li>
+          <li class="nav-item"><a href="menu.html" class="nav-link">MENU</a></li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">PAGES <span class="arrow-down"></span></a>
+            <ul class="dropdown-menu">
+              <li><a href="menu.html">Our Menu</a></li>
+              <li><a href="menu.html?category=cakes">Special Cakes</a></li>
+              <li><a href="index.html#adventure-parallax">Gallery</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">BLOG</a></li>
+          <li class="nav-item active"><a href="order-list.html" class="nav-link">MY LIST <span id="list-count" style="margin-left: 5px; background-color: var(--primary-pink); color: var(--text-dark); padding: 2px 6px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">0</span></a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <a href="order-list.html" class="cart-btn" aria-label="Order List" id="list-button" style="background-color: var(--primary-pink); border-color: var(--primary-pink);">
+          <svg viewBox="0 0 24 24" class="cart-icon" style="fill: var(--text-dark);">
+            <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/>
+          </svg>
+          <span class="cart-badge" id="list-count-badge" style="background-color: var(--text-white); color: var(--text-dark); border-color: var(--primary-pink);">0</span>
+        </a>
+        <a href="menu.html" class="menu-btn" id="menu-cta-btn">
+          MENU
+          <svg viewBox="0 0 24 24" class="menu-icon" aria-hidden="true">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="menu-hero-banner" aria-label="Order List Page Banner">
+    <div class="banner-bg-images">
+      <div class="bg-img" style="background-image: url('assets/menu-fudge-cake.png'); filter: blur(3px);"></div>
+    </div>
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+      <div class="tagline light-tagline" style="justify-content: center; margin-bottom: 1rem;">
+        <span class="tag-toggle">
+          <span class="toggle-circle pink"></span>
+          <span class="toggle-circle white"></span>
+        </span>
+        YOUR SELECTIONS
+      </div>
+      <h1 class="banner-title">YOUR ORDER LIST</h1>
+      <p class="banner-subtitle">Review your sweet delicacies, adjust quantities, and proceed to provide order delivery details below.</p>
+    </div>
+  </section>
+
+  <!-- Main Order List Content -->
+  <section class="contact-section" id="order-list-section">
+    <div class="contact-container">
+      
+      <!-- Left Column: Items List -->
+      <div class="contact-info-col" id="list-items-container" style="gap: 1.5rem;">
+        <!-- Dynamically populated list items will appear here -->
+        <div class="info-card" style="justify-content: center; padding: 3rem; text-align: center; flex-direction: column; gap: 1rem;">
+          <span style="font-size: 3rem;">🧁</span>
+          <h3>Your order list is empty</h3>
+          <p>Explore our menu and add some fresh, premium delicacies to start your order list!</p>
+          <a href="menu.html" class="btn btn-primary" style="margin-top: 1rem; width: max-content; align-self: center;">BROWSE MENU</a>
+        </div>
+      </div>
+
+      <!-- Right Column: Summary Card -->
+      <div class="contact-form-col">
+        <div class="form-wrapper-card" id="list-summary-card">
+          <h2 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 800; color: var(--primary-pink); letter-spacing: 0.5px; border-bottom: 2px solid rgba(242, 166, 200, 0.15); padding-bottom: 1rem; margin-bottom: 1.5rem; text-transform: uppercase;">
+            Order Summary
+          </h2>
+
+          <div style="display: flex; flex-direction: column; gap: 1.2rem; margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.95rem; color: var(--text-cream);">
+              <span>Subtotal:</span>
+              <strong id="summary-subtotal" style="color: var(--text-white);">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.95rem; color: var(--text-cream);">
+              <span>Estimated Delivery:</span>
+              <strong style="color: #a8ba68;">FREE</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.95rem; color: var(--text-cream); border-bottom: 1px dashed rgba(242, 166, 200, 0.15); padding-bottom: 1rem;">
+              <span>GST (Included):</span>
+              <strong style="color: var(--text-white);">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.5rem;">
+              <strong style="color: var(--text-white); font-family: var(--font-heading); font-size: 1.1rem; letter-spacing: 0.5px;">ESTIMATED TOTAL:</strong>
+              <strong id="summary-total" style="color: var(--primary-pink); font-size: 1.6rem; font-family: var(--font-heading);">₹0</strong>
+            </div>
+          </div>
+
+          <a href="contact.html?type=order" class="btn btn-primary" id="proceed-checkout-btn" style="width: 100%; justify-content: center; height: 52px; font-size: 0.9rem; pointer-events: none; opacity: 0.5;">
+            PROCEED TO ORDER FORM
+            <span class="btn-chevrons">
+              <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Left Column: Brand Info & Newsletter -->
+      <div class="footer-brand-col">
+        <a href="index.html" class="logo footer-logo">
+          <img src="nobg_lisalicious.png" alt="Lisalicious Logo" class="logo-img">
+        </a>
+
+        <p class="footer-desc">From classic favorites to custom designs, each bake is made with love, ensuring
+          freshness, flavor, and a touch of magic in every bite.</p>
+
+        <div class="footer-newsletter">
+          <h4 class="newsletter-title">SUBSCRIBE TO OUR NEWSLETTER</h4>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Enter your email" required
+              aria-label="Email address for newsletter subscription">
+            <button type="submit" class="newsletter-submit-btn" id="newsletter-submit-btn">
+              <span>SUBSCRIBE</span>
+              <svg class="icon-spinner" viewBox="0 0 24 24" style="display: none;">
+                <path fill="currentColor"
+                  d="M12 2A10 10 0 1 0 22 12A10 10 0 0 0 12 2Zm0 18a8 8 0 1 1 8-8A8 8 0 0 1 12 20Z" opacity=".25" />
+                <path fill="currentColor" d="M12 4V2A10 10 0 0 0 2 12h2a8 8 0 0 1 8-8Z" />
+              </svg>
+              <svg class="icon-checkmark" viewBox="0 0 24 24" style="display: none;">
+                <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                  d="M5 13l4 4L19 7" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Links Grid Column -->
+      <div class="footer-links-grid">
+        <!-- Col 1: Main Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">MAIN PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#about-us">ABOUT US</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Our Bakes -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">OUR BAKES</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html?category=breads">SOURDOUGH BREAD</a></li>
+            <li><a href="menu.html?category=cakes">CELEBRATION CAKES</a></li>
+            <li><a href="menu.html?category=pastries">FRENCH PASTRIES</a></li>
+            <li><a href="menu.html?category=pastries">RASPBERRY TARTS</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Utility Pages -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">UTILITY PAGE</h4>
+          <ul class="footer-links">
+            <li><a href="#">STYLE GUIDE</a></li>
+            <li><a href="#">LICENSES</a></li>
+            <li><a href="#">CHANGELOG</a></li>
+            <li><a href="404.html">404 PAGE</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Follow Us Social handles -->
+      <div class="footer-social-col">
+        <h4 class="footer-col-title">FOLLOW US</h4>
+        <div class="footer-social-icons">
+          <!-- Facebook -->
+          <a href="#" class="social-icon-btn facebook" aria-label="Follow Lisalicious on Facebook">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z" />
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="social-icon-btn instagram" aria-label="Follow Lisalicious on Instagram">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+          </a>
+          <!-- X (Twitter) -->
+          <a href="#" class="social-icon-btn x" aria-label="Follow Lisalicious on X">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-icon-btn youtube" aria-label="Follow Lisalicious on YouTube">
+            <svg viewBox="0 0 24 24" class="social-svg">
+              <path
+                d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.528 3.545 12 3.545 12 3.545s-7.528 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.022 0 12 0 12s0 3.978.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.86.508 9.388.508 9.388.508s7.528 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.978 24 12 24 12s0-3.978-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Copyright Bar -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p class="copyright-text">© Copyright 2026, All Rights Reserved by Lisalicious</p>
+        <div class="footer-legal-links">
+          <a href="#">PRIVACY POLICY</a>
+          <a href="#">TERMS & CONDITIONS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
+    </svg>
+  </button>
+
+  <!-- Interactive JS -->
+  <script src="index.js?v=2"></script>
+</body>
+
+</html>
